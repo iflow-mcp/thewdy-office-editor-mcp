@@ -1,0 +1,2 @@
+[console_scripts]
+office-editor-mcp = office_editor_mcp:main

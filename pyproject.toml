@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iflow-mcp_thewdy-office-editor-mcp"
+version = "0.1.0"
+description = "MCP server for Office document processing (Word, Excel, PowerPoint)"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [
+    {name = "theWDY", email = "thewdy@example.com"}
+]
+keywords = ["mcp", "office", "word", "excel", "powerpoint", "document"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "mcp>=0.1.4",
+    "python-docx>=0.8.11",
+    "Pillow>=9.0.0",
+]
+
+[project.optional-dependencies]
+full = [
+    "openpyxl>=3.0.0",
+    "python-pptx>=0.6.0",
+    "pdf2docx>=0.5.0",
+    "PyPDF2>=2.0.0",
+    "pytesseract>=0.3.0",
+    "deepl>=1.0.0",
+    "cryptography>=3.0.0",
+    "sqlalchemy>=1.4.0",
+    "pandas>=1.0.0",
+    "numpy>=1.0.0",
+]
+
+[project.scripts]
+office-editor-mcp = "office_editor_mcp:main"
+
+[project.urls]
+Homepage = "https://github.com/iflow-mcp/thewdy-office-editor-mcp"
+Repository = "https://github.com/iflow-mcp/thewdy-office-editor-mcp"
+Issues = "https://github.com/iflow-mcp/thewdy-office-editor-mcp/issues"
+
+[tool.setuptools]
+packages = ["office_editor_mcp"]
+
+[tool.setuptools.package-data]
+"office_editor_mcp" = ["servers/*.py"]

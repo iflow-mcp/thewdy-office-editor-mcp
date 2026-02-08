@@ -1,0 +1,17 @@
+LICENSE
+README.md
+pyproject.toml
+iflow_mcp_thewdy_office_editor_mcp.egg-info/PKG-INFO
+iflow_mcp_thewdy_office_editor_mcp.egg-info/SOURCES.txt
+iflow_mcp_thewdy_office_editor_mcp.egg-info/dependency_links.txt
+iflow_mcp_thewdy_office_editor_mcp.egg-info/entry_points.txt
+iflow_mcp_thewdy_office_editor_mcp.egg-info/requires.txt
+iflow_mcp_thewdy_office_editor_mcp.egg-info/top_level.txt
+office_editor_mcp/__init__.py
+office_editor_mcp/__main__.py
+office_editor_mcp/main.py
+office_editor_mcp/servers/__init__.py
+office_editor_mcp/servers/excel_server.py
+office_editor_mcp/servers/general_server.py
+office_editor_mcp/servers/powerpoint_server.py
+office_editor_mcp/servers/word_server.py
